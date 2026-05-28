@@ -148,7 +148,9 @@ This project is open source and available under the MIT License. Feel free to us
 
 ## 👤 Author
 
-Created as a Frontend Mentor challenge project.
+**Ahmed Mostafa** - Frontend Developer
+
+Created as a Frontend Mentor challenge project to showcase modern web development skills.
 
 ## 🔗 Resources
 
@@ -159,4 +161,6 @@ Created as a Frontend Mentor challenge project.
 
 ---
 
-**Happy Coding!** 🚀 If you found this helpful, consider starring this repository and checking out other Frontend Mentor solutions.
+**Happy Coding!** 🚀 Built with ❤️ by **Ahmed Mostafa**
+
+If you found this helpful, consider starring this repository and checking out other Frontend Mentor solutions.
